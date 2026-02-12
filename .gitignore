@@ -22,11 +22,11 @@ wheels/
 
 # Virtual environments
 venv/
-ENV/
 env/
+ENV/
 .venv
 
-# IDE
+# IDEs
 .vscode/
 .idea/
 *.swp
@@ -34,28 +34,33 @@ env/
 *~
 .DS_Store
 
-# Data
-data/raw/
-data/processed/
-*.csv
-*.jsonl
-
-# Models
-models/
-*.h5
-*.hdf5
-*.pickle
-
-# Environment
-.env
-.env.local
-*.log
-
 # Testing
 .pytest_cache/
 .coverage
 htmlcov/
+.tox/
+*.cover
 
-# OS
-.DS_Store
-Thumbs.db
+# MLflow
+mlruns/
+mlruns.db
+
+# Models (large files - track with Git LFS or external storage)
+models/*.bin
+models/*.ftz
+models/*.pkl
+
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+
