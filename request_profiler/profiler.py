@@ -234,7 +234,7 @@ class RequestProfiler:
 
                 # Determine complexity level (2-tier system: LOW or HIGH)
                 # Cutoff at 0.5: scores < 0.5 are LOW, scores >= 0.5 are HIGH
-                if complexity_score < 0.3:
+                if complexity_score < 0.5:
                     complexity_level = "LOW"
                 else:
                     complexity_level = "HIGH"
